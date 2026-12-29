@@ -47,6 +47,7 @@ class UserProfile(BaseModel):
     height_cm: Annotated[float, Field(ge=120, le=230)]
     weight_kg: Annotated[float, Field(ge=35, le=250)]
     goal: Literal["lose_weight", "maintain", "gain_muscle"]
+    activity_level: Literal["sedentary", "moderate", "active", "very_active"]
     daily_activity: Literal["sedentary", "standing", "physical"]  # hors sport
     # sports: list[Sport]  # liste vide = ne pratique aucun sport
 

@@ -1,2 +1,4 @@
-uv.lock
-app/credentials.json
+/app/__pycache__/
+/uv.lock
+/credentials.json
+/token.json

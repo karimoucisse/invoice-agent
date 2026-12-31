@@ -36,7 +36,7 @@ class Entreprise(BaseModel):
     """État consolidé d'une candidature dans le JSON/BDD."""
     entreprise: str = Field(min_length=1)
     thread_id: Optional[str] = Field(default=None, description="ID du thread de discussion")
-    email: Optional[str] = Field(default=None, description="Email de l'entreprise")
+    from_addr: Optional[str] = Field(default=None, description="Email de l'entreprise")
     poste: Optional[str] = Field(default=None, description="Poste recherché")
     contact: Optional[str] = Field(default=None, description="Contact dans l'entreprise")
     statut: StoredStatus
